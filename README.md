@@ -1,23 +1,30 @@
-A simple Library Management System built using SQL to manage books, authors, members, and borrowing records efficiently.
-This project demonstrates database design, SQL queries, and CRUD operations commonly used in real-world applications.
+# Library Management System (SQL)
 
-Features :
+A simple Library Management System implemented using MySQL to manage books, members, and book issuance/returns. This project demonstrates basic database design, SQL queries, and operations such as issue and return of books.
 
-Add, update, and delete book records
-Manage authors and book details
-Track issued and returned books
-Maintain member information
-Prevent duplicate entries using constraints
-Use of primary keys and foreign keys
+---
 
+##  Features
 
+- Add and manage **books** and **members**  
+- Issue books to members  
+- Return books and update available copies  
+- Track issued books and return dates  
+- Useful queries for books, members, and issued records  
 
-Technologies Used :
+---
 
-Database: MySQL
-Language: SQL
-Tools: MySQL Workbench / VS Code
+##  Technologies Used
 
+- **Database:** MySQL  
+- **SQL Concepts:**  
+  - CREATE DATABASE / TABLE  
+  - INSERT, UPDATE, DELETE  
+  - PRIMARY KEY, FOREIGN KEY  
+  - AUTO_INCREMENT  
+  - JOINs and aggregate queries  
 
-If you like this project
-Give it a ⭐ on GitHub — it really helps!
+---
+
+##  Project Structure
+
